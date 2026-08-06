@@ -3,4 +3,10 @@ name = "zero2prod"
 version = "0.1.0"
 edition = "2024"
 
+description = "Email Newsletter"
+license = "MIT"
+repository = "https://github.com/mk-ramkumar/zero2prod"
+homepage =  "https://github.com/mk-ramkumar/zero2prod"
+documentation = "https://docs.rs/zero2prod"
+
 [dependencies]
